@@ -1,0 +1,7 @@
+{
+  "name": "NexusAI - The Ultimate SaaS Hub",
+  "description": "A high-performance landing page for a modern SaaS platform featuring Framer Motion animations and an integrated AI copy generator using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
